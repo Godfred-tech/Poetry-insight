@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Types of Poems</title>
+  <style>
+    body { 
+      background: linear-gradient(to bottom right, #8e0e00, #ffb347);
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background-color: rgba(0,0,0,0.8);
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav ul li {
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: yellow;
+    }
+
+    h1 {
+      font-size: 50px;
+      text-align: center;
+      color: white;
+      margin-top: 20px;
+    }
+
+    hr {
+      margin: 20px auto;
+      width: 80%;
+      border: 1px solid white;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      margin: 30px auto;
+      max-width: 900px;
+    }
+
+    .section-title {
+      font-size: 36px;
+      font-weight: bold;
+      margin-top: 30px;
+      color: #8e0e00;
+    }
+
+    .poem-text {
+      font-size: 20px;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .poem-example {
+      font-size: 20px;
+      font-style: italic;
+      background: rgba(255, 235, 205, 0.6);
+      padding: 15px;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.8);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Poems</a></li>
+      <li><a href="types.html">Types of Poems</a></li>
+    </ul>
+  </nav>
+
+  <h1>The 4 Types of Poems</h1>
+  <hr>
+
+  <div class="card">
+    <p class="section-title">1. Acrostic</p>
+    <p class="poem-text">Acrostic poems spell out a word or phrase using the first letter of each line. They are often playful and creative, making them popular in schools and beginner poetry exercises.</p>
+    <p class="poem-example">
+      <b>P</b>erfect tool for writing on the fly <br>
+      <b>E</b>volution from quills to ballpoints <br>
+      <b>N</b>o keyboard can match the joy of handwriting
+    </p>
+    <p class="poem-text"><i>Acrostics don’t require rhyme or meter, but they encourage creativity in word choice and structure.</i></p>
+
+    <p class="section-title">2. Ballad</p>
+    <p class="poem-text">Ballads are narrative poems, often musical in tone, that tell a story through quatrains. They frequently use rhyme schemes like ABCB or ABAB, giving them rhythm and flow similar to songs.</p>
+    <p class="poem-example">
+      And through the drifts the snowy clifts<br>
+      Did send a dismal sheen <br>
+      Nor shapes of men nor beasts we ken <br>
+      The ice was all between
+    </p>
+    <p class="poem-text"><i>Ballads are timeless because they combine storytelling with melody, making them memorable and emotionally powerful.</i></p>
+
+    <p class="section-title">3. Elegy</p>
+    <p class="poem-text">Elegies are reflective poems written to mourn loss, often ending with hope or redemption. They originated in ancient Greece and remain a powerful way to express grief and remembrance.</p>
+    <p class="poem-example">
+      I am not resigned to the shutting away of loving hearts in the hard ground. <br>
+      Into the darkness they go, the wise and the lovely. <br>
+      Crowned with lilies and with laurel they go; but I am not resigned.
+    </p>
+
+    <p class="section-title">4. Epic</p>
+    <p class="poem-text">Epics are long, grand poems that tell heroic tales of gods, warriors, and legendary figures. They often blend history with myth, inspiring awe and cultural pride.</p>
+    <p class="poem-example">
+      When the gods created Gilgamesh they gave him a perfect body. <br>
+      Shamash the glorious sun endowed him with beauty, <br>
+      Adad the storm god endowed him with courage. <br>
+      Two-thirds they made him god and one-third man.
+    </p>
+    <p class="poem-text"><i>Epics are not just stories; they are cultural treasures that preserve history, values, and imagination across generations.</i></p>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Poetry Insights | Designed for learners and lovers of literature</p>
+  </footer>
+
+  <script>
+    // Highlight current page in nav
+    const links = document.querySelectorAll("nav a");
+    links.forEach(link => {
+      if (link.href === window.location.href) {
+        link.style.color = "orange";
+      }
+    });
+  </script>
+</body>
+</html>
